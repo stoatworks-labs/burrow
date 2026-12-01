@@ -357,7 +357,7 @@ checksum = "72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649"
 
 [[package]]
 name = "burrow"
-version = "0.5.0"
+version = "0.6.0"
 dependencies = [
  "burrow-core",
  "burrow-device",
@@ -381,7 +381,7 @@ dependencies = [
 
 [[package]]
 name = "burrow-core"
-version = "0.5.0"
+version = "0.6.0"
 dependencies = [
  "flate2",
  "hex",
@@ -400,7 +400,7 @@ dependencies = [
 
 [[package]]
 name = "burrow-device"
-version = "0.5.0"
+version = "0.6.0"
 dependencies = [
  "espflash",
  "flate2",
@@ -416,7 +416,7 @@ dependencies = [
 
 [[package]]
 name = "burrow-plan"
-version = "0.5.0"
+version = "0.6.0"
 dependencies = [
  "serde",
 ]

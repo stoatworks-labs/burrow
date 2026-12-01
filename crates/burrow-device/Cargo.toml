@@ -1,6 +1,6 @@
 [package]
 name = "burrow-device"
-version = "0.5.0"
+version = "0.6.0"
 edition = "2021"
 # espflash 4.6 needs 1.95. The other crates still say 1.85 because nothing in
 # them needs more; the app as a whole needs whatever its newest member does.

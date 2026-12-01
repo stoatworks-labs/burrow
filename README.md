@@ -238,7 +238,7 @@ owner.
 
 ## Status
 
-**Beta, at v0.5.0.** New in v0.5.0: a *PowerPoint* tab, for the add-ins that work
+**Beta, at v0.6.0.** New in v0.6.0: a *Firmware* tab that writes CANary and BirdDog PLAY firmware, or an image of your own to any ESP32 board. New in v0.5.0: a *PowerPoint* tab, for the add-ins that work
 inside PowerPoint, starting with Font Manager for PowerPoint. Burrow puts an add-in's
 manifest exactly where the add-in's own installer would, so either can see what the
 other installed. It finds the add-in by the ID inside that file, so a copy the installer
